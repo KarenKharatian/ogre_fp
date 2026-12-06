@@ -1,6 +1,8 @@
 /*
 	Ogre First Person Controller
 	
+	MIT License
+	
 	Copyright (c) 2026 Karen Kharatian
 
 	https://github.com/KarenKharatian
