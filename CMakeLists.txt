@@ -9,7 +9,7 @@ endif()
 project ("OgreTest")
 
 # Specify the path to OGREConfig.cmake
-set(OGRE_DIR "ogre-sdk-v14.4.1-msvc142-x64/Cmake" CACHE PATH "Path to OGRE")
+set(OGRE_DIR "ogre-sdk-v14.6.4-msvc142-x64/Cmake" CACHE PATH "Path to OGRE")
 
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY "${CMAKE_SOURCE_DIR}/ogre-sdk-v14.4.1-msvc142-x64/bin")
 
