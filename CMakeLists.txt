@@ -27,7 +27,3 @@ endif()
 
 # this also sets the includes and pulls third party dependencies
 target_link_libraries(OgreTest OgreBites)
-
-
-
-# TODO: Add tests and install targets if needed.
