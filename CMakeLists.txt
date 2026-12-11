@@ -17,7 +17,7 @@ set(CMAKE_RUNTIME_OUTPUT_DIRECTORY "${CMAKE_SOURCE_DIR}/ogre-sdk-v14.6.4-msvc142
 # The CONFIG flag makes sure we get OGRE instead of OGRE-next
 find_package(OGRE REQUIRED COMPONENTS Bites CONFIG)
 
-# Add source to this project's executable.
+# Add source to this project's executable
 add_executable (OgreTest "main.cpp"  "FirstPersonController.h" "FirstPersonController.cpp")
 
 
